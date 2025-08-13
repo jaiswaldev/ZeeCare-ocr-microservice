@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+app/venv/
+app/.venv/
+
+# Environment variables
+.env
+
+# Large model weights
+TrOCR_Final_Model/pytorch_model.bin
+TrOCR_Final_Model/model.safetensors
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints
+
+# Logs / temp files
+*.log
+tmp/
+
+# OS-specific
+.DS_Store
+Thumbs.db
